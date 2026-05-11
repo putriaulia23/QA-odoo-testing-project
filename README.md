@@ -1,6 +1,5 @@
 # QA-odoo-testing-project
 
-Odoo ERP - Functional Testing Portfolio
 Project Overview
 Repository ini berisi dokumentasi pengetesan fungsional (manual testing) pada sistem Odoo ERP (Demo Environment). Proyek ini bertujuan untuk memvalidasi alur kerja bisnis inti (Sales, Inventory, & Purchase) serta memastikan integritas data dan keamanan akses pengguna.
 
